@@ -27,6 +27,10 @@
 | ![鉴皮](docs/t3-sc2-jianpi.png) | ![陈皮落版](docs/t3-sc5-luoban.png) |
 
 > 视频文件不随仓库分发；以上为成片关键帧，按本 README 流程可复现。
+> b站视频展示： https://www.bilibili.com/video/BV1q4CGzsEkR/?vd_source=86926e418c83af75f6850b5546388a79
+>
+
+
 
 ---
 
@@ -120,3 +124,5 @@ tvc-ad/
 ## License
 
 代码部分 MIT。案例关键帧为 AI 生成的测试素材。
+
+感谢社区支持： https://linux.do
