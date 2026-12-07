@@ -78,7 +78,19 @@
 
 ## 快速开始
 
-**依赖**：Python 3.9+、Pillow、ffmpeg（在 PATH）、[apiz](https://apiz.ai) CLI（已登录，图片走 `apiz/gpt-image-2.6-flare`，视频走 `minimax/h3`）。
+**依赖**：Python 3.9+、Pillow、ffmpeg（在 PATH）、apiz CLI。
+
+**安装 apiz CLI**（图片与视频的生成入口，注册即送试用积分）：
+
+1. 打开 [https://apiz.ai/#/?ref=WQC38HYF](https://apiz.ai/#/?ref=WQC38HYF) 注册账号；
+2. 安装 CLI 并登录（登录后 `apiz account balance` 可查余额）：
+
+```bash
+npm install -g @apiz/cli   # 或按官网指引安装
+apiz login                  # 登录你的 apiz 账号
+```
+
+图片模型走 `apiz/gpt-image-2.6-flare`（≈15 积分/张），视频模型走 `minimax/h3`（480p 12 积分/秒 + 7 Context/次）。
 
 **安装**（项目级）：
 

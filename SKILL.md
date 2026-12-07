@@ -54,4 +54,4 @@ user-invocable: true
 
 ## 依赖
 
-Python 3.9+、Pillow、ffmpeg（在 PATH）、apiz CLI（`apiz` 在 PATH，已登录）。图片模型 `apiz/gpt-image-2.6-flare`（≈15 积分/张），视频模型 `minimax/h3`（480p 12 积分/秒 + 7 Context/次）。
+Python 3.9+、Pillow、ffmpeg（在 PATH）、apiz CLI（[`https://apiz.ai/#/?ref=WQC38HYF`](https://apiz.ai/#/?ref=WQC38HYF) 注册，`apiz` 在 PATH 且已登录）。图片模型 `apiz/gpt-image-2.6-flare`（≈15 积分/张），视频模型 `minimax/h3`（480p 12 积分/秒 + 7 Context/次）。
