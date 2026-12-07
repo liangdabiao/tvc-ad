@@ -17,7 +17,7 @@
 完整分镜表、素材职责声明、产品锁与实际提交的视频提示词全文见 [examples/01-jia-fa/](examples/01-jia-fa/README.md)。
 
 > 视频文件不随仓库分发；以上为成片关键帧，按本 README 流程可复现。
-> b站视频展示： https://www.bilibili.com/video/BV1q4CGzsEkR/?vd_source=86926e418c83af75f6850b5546388a79
+> b站视频展示： https://www.bilibili.com/video/BV1LKkUzQEyr/?vd_source=86926e418c83af75f6850b5546388a79
 >
 
 ---
@@ -83,12 +83,7 @@
 **安装 apiz CLI**（图片与视频的生成入口，注册即送试用积分）：
 
 1. 打开 [https://apiz.ai/#/?ref=WQC38HYF](https://apiz.ai/#/?ref=WQC38HYF) 注册账号；
-2. 安装 CLI 并登录（登录后 `apiz account balance` 可查余额）：
-
-```bash
-npm install -g @apiz/cli   # 或按官网指引安装
-apiz login                  # 登录你的 apiz 账号
-```
+2. 按官网指引安装 CLI，并登录你的 apiz 账号（登录后 `apiz account balance` 可查余额）。
 
 图片模型走 `apiz/gpt-image-2.6-flare`（≈15 积分/张），视频模型走 `minimax/h3`（480p 12 积分/秒 + 7 Context/次）。
 
@@ -122,8 +117,7 @@ tvc-ad/
 │   ├── tvc-sop.md               # 导演执行 SOP：brief/创意/钩子/镜头表/资产/QC/复盘
 │   ├── h3-prompt.md             # 素材职责声明、产品锁、任务分段时间轴、六层关键帧
 │   └── recipes-tvc.md           # 运行时代码配方（多视图、关键帧链、15s R2V、贴字）
-├── examples/01-jia-fa/          # 标准案例：假发 TVC（分镜表+提示词全文+关键帧）
-└── docs/                        # 案例关键帧截图 + 示例产品图
+└── examples/01-jia-fa/          # 标准案例：假发 TVC（分镜表+提示词全文+关键帧）
 ```
 
 ## License
