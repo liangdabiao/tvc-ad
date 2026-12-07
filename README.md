@@ -17,7 +17,7 @@
 完整分镜表、素材职责声明、产品锁与实际提交的视频提示词全文见 [examples/01-jia-fa/](examples/01-jia-fa/README.md)。
 
 > 视频文件不随仓库分发；以上为成片关键帧，按本 README 流程可复现。
-> b站视频展示： https://www.bilibili.com/video/BV1LKkUzQEyr/?vd_source=86926e418c83af75f6850b5546388a79
+> b站视频展示：  https://www.bilibili.com/video/BV17AkUz9EVJ/?vd_source=86926e418c83af75f6850b5546388a79
 >
 
 ---
