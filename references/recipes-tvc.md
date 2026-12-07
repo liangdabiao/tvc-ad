@@ -76,7 +76,7 @@ for kf in cfg["keyframes"]:
 ## ② R2V 一条成片（minimax/h3，15s ≈187 积分）
 
 ```python
-# content = 5 张关键帧（role=reference_image，顺序即 @ImageN）+ 1 条中文文学化时间轴
+# content = 5 张关键帧（role=reference_image，顺序即 @ImageN）+ 1 条动作+运镜时间轴
 STYLE = cfg["style"]["style_cn"]
 spans = ["0-3s", "3-6s", "6-9s", "9-12s", "12-15s"]
 acts = [s["action"] for s in cfg["r2v"]["shots"]]
@@ -124,4 +124,4 @@ ffmpeg -y -i 成片-480p.mp4 -vf "fps=12,scale=480:-2:flags=lanczos,split[s0][s1
 - [ ] duration = 15（各镜 3s），分辨率 480p（小样档），比例与关键帧一致
 - [ ] 无负面词；风格句正面描述；单镜单动作；镜头间物理状态连贯
 - [ ] Slogan 未捏造（没给就纯光影落版）；提示词里不写具体品牌文字
-- [ ] 文学化：每段有材质/光影/感官细节，不是动作清单；总长 ≤800 字
+- [ ] 每段只写动作+运镜，无任何商品外观描写；总长 ≤500 字
